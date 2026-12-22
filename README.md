@@ -62,3 +62,4 @@ Set up one chain, preamp then filter then modulation, and audition it on a singl
 Arturia and Fx Collection are trademarks of their respective owners. This page is an unofficial description for Windows users and is not endorsed by the vendor.
 
 <!-- m:bbd5e0df6e -->
+
